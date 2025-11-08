@@ -1,0 +1,13 @@
+# Ignore Python virtual environment
+emnist/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Ignore system files
+.DS_Store
+
+# Ignore output or result folders
+results/
